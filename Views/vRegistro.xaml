@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="atupizaS2B.Views.vRegistro"
+             Title="vRegistro">
+    <VerticalStackLayout
+        Spacing="15"
+        Padding="20"
+        >
+        <Label 
+            Text="Ventana de Registro"
+            FontSize="22"
+            TextColor="Blue"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Border Stroke="DarkRed">
+        <Entry x:Name="txtNombre"
+               Placeholder="Ingresa tu nombre"/>
+        </Border>
+        
+        <!--COMBOBOX-->
+        <Picker x:Name="pkCarrera" Title="carrera">
+            <Picker.Items>
+                <x:String>Sistemas</x:String>
+                <x:String>Informática</x:String>
+                <x:String>Electrónica</x:String>
+                <x:String>Contabilidad</x:String>
+            </Picker.Items>
+            </Picker>
+        
+        <!--CALENDARIO-->
+        <Label Text="Selecciona tu fecha de nacimiento:"
+               TextColor="Red"/>
+        <DatePicker x:Name="dpNacimiento"
+                    Format="dd/MM/yyyy"/>
+           <!--BOTON-->
+        <Button x:Name="btnImprimir"
+                Text="Imprimir"
+                Clicked="btnImprimir_Clicked"/>
+        
+    </VerticalStackLayout>
+</ContentPage>
